@@ -10,7 +10,7 @@
 	 prov:wasAttributedTo :agent3;
 	 prov:wasAttributedTo <https://github.com/dgarijo/Widoco/>,<http://www.essepuntato.it/lode/>;
 	 prov:specializationOf <https://edint.es/def/zona-regulatoria>;
-	 prov:wasRevisionOf <https://github.com/EDINT-Ontologia/edint-ontologia-zona-regulatoria/releases/tag/v0.2.0>;
+	 prov:wasRevisionOf <https://github.com/EDINT-Ontologia/edint-ontologia-zona-regulatoria/releases/tag/v0.2>;
 	 prov:wasGeneratedAt "2026-01-27";
 .
 :agent0 a prov:Agent; foaf:name "Daniel Doña".

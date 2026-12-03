@@ -35,7 +35,7 @@
                                                       "Currently, vocabularies exist for administrative divisions (esadm) and geometries (GeoSPARQL), but there was a semantic gap for representing functional entities that overlay the urban grid (LEZ, Loading/Unloading, etc.) without adhering to fixed administrative boundaries. This ontology fills that gap."@en ;
                                          rdfs:label "Regulated Zones"@en ,
                                                     "Zonas Regulatorias"@es ;
-                                         owl:priorVersion <https://github.com/EDINT-Ontologia/edint-ontologia-zona-regulatoria/releases/tag/v0.2.0> ;
+                                         owl:priorVersion <https://github.com/EDINT-Ontologia/edint-ontologia-zona-regulatoria/releases/tag/v0.2> ;
                                          owl:versionInfo "0.2.1" ;
                                          <https://schema.org/codeRepository> <https://github.com/EDINT-Ontologia/edint-ontologia-zona-regulatoria> ;
                                          <https://schema.org/creativeWorkStatus> "Ontology Specification"@en ;

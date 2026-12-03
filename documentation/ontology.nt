@@ -41,7 +41,7 @@ _:genid6 <http://xmlns.com/foaf/0.1/homepage> <https://www.femp.es/> .
 <https://edint.es/def/zona-regulatoria> <http://www.w3.org/2000/01/rdf-schema#comment> "Currently, vocabularies exist for administrative divisions (esadm) and geometries (GeoSPARQL), but there was a semantic gap for representing functional entities that overlay the urban grid (LEZ, Loading/Unloading, etc.) without adhering to fixed administrative boundaries. This ontology fills that gap."@en .
 <https://edint.es/def/zona-regulatoria> <http://www.w3.org/2000/01/rdf-schema#label> "Regulated Zones"@en .
 <https://edint.es/def/zona-regulatoria> <http://www.w3.org/2000/01/rdf-schema#label> "Zonas Regulatorias"@es .
-<https://edint.es/def/zona-regulatoria> <http://www.w3.org/2002/07/owl#priorVersion> <https://github.com/EDINT-Ontologia/edint-ontologia-zona-regulatoria/releases/tag/v0.2.0> .
+<https://edint.es/def/zona-regulatoria> <http://www.w3.org/2002/07/owl#priorVersion> <https://github.com/EDINT-Ontologia/edint-ontologia-zona-regulatoria/releases/tag/v0.2> .
 <https://edint.es/def/zona-regulatoria> <http://www.w3.org/2002/07/owl#versionInfo> "0.2.1" .
 <https://edint.es/def/zona-regulatoria> <https://schema.org/codeRepository> <https://github.com/EDINT-Ontologia/edint-ontologia-zona-regulatoria> .
 <https://edint.es/def/zona-regulatoria> <https://schema.org/creativeWorkStatus> "Ontology Specification"@en .
