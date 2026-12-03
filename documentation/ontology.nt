@@ -1,12 +1,12 @@
 <https://edint.es/def/zona-regulatoria> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
-<https://edint.es/def/zona-regulatoria> <http://www.w3.org/2002/07/owl#versionIRI> <https://edint.es/def/zona-regulatoria/0.2.1> .
+<https://edint.es/def/zona-regulatoria> <http://www.w3.org/2002/07/owl#versionIRI> <https://edint.es/def/zona-regulatoria/0.2.2> .
 <https://edint.es/def/zona-regulatoria> <http://www.w3.org/2002/07/owl#imports> <http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio> .
 <https://edint.es/def/zona-regulatoria> <http://www.w3.org/2002/07/owl#imports> <http://vocab.linkeddata.es/datosabiertos/def/urbanismo-infraestructuras/callejero> .
 <https://edint.es/def/zona-regulatoria> <http://www.w3.org/2002/07/owl#imports> <http://www.opengis.net/ont/geosparql> .
 <https://edint.es/def/zona-regulatoria> <http://purl.org/dc/terms/abstract> "Esta ontología tiene como propósito definir, categorizar y relacionar las Zonas Regulatorias en el contexto de la movilidad inteligente y la gestión urbana (Smart Cities). Se ha diseñado como una extensión modular de la ontología del Sector Público de España (esadm). Cubre el vacío semántico para representar entidades funcionales que se superponen a la trama urbana (como Zonas de Bajas Emisiones, Carga y Descarga, o Sandboxes regulatorios) sin responder necesariamente a límites administrativos fijos."@es .
 <https://edint.es/def/zona-regulatoria> <http://purl.org/dc/terms/abstract> "This ontology aims to define, categorize, and relate Regulatory Zones in the context of smart mobility and urban management (Smart Cities). It is designed as a modular extension of the Spanish Public Sector ontology (esadm)."@en .
-<https://edint.es/def/zona-regulatoria> <http://purl.org/dc/terms/bibliographicCitation> "EDINT Regulated Zone Ontology. EDINT. Revision: v0.2.1."@en .
-<https://edint.es/def/zona-regulatoria> <http://purl.org/dc/terms/bibliographicCitation> "Ontología EDINT de Zonas Regulatorias. EDINT. Revisión: v0.2.1."@es .
+<https://edint.es/def/zona-regulatoria> <http://purl.org/dc/terms/bibliographicCitation> "EDINT Regulated Zone Ontology. EDINT. Revision: v0.2.2."@en .
+<https://edint.es/def/zona-regulatoria> <http://purl.org/dc/terms/bibliographicCitation> "Ontología EDINT de Zonas Regulatorias. EDINT. Revisión: v0.2.2."@es .
 <https://edint.es/def/zona-regulatoria> <http://purl.org/dc/terms/created> "2026-01-27"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://edint.es/def/zona-regulatoria> <http://purl.org/dc/terms/creator> _:genid1 .
 _:genid1 <https://schema.org/affiliation> <https://oeg.fi.upm.es/> .
@@ -22,9 +22,9 @@ _:genid4 <https://schema.org/affiliation> <https://oeg.fi.upm.es/> .
 _:genid4 <http://xmlns.com/foaf/0.1/name> "Oscar Corcho" .
 <https://edint.es/def/zona-regulatoria> <http://purl.org/dc/terms/description> "Esta ontología tiene como propósito definir, categorizar y relacionar las Zonas Regulatorias en el contexto de la movilidad inteligente y la gestión urbana (Smart Cities). Se ha diseñado como una extensión modular de la ontología del Sector Público de España (esadm)."@es .
 <https://edint.es/def/zona-regulatoria> <http://purl.org/dc/terms/description> "This ontology aims to define, categorize, and relate Regulatory Zones in the context of smart mobility and urban management (Smart Cities). It is designed as a modular extension of the Spanish Public Sector ontology (esadm)."@en .
-<https://edint.es/def/zona-regulatoria> <http://purl.org/dc/terms/issued> "2026-09-17"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://edint.es/def/zona-regulatoria> <http://purl.org/dc/terms/issued> "2026-12-03"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://edint.es/def/zona-regulatoria> <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by-sa/4.0/> .
-<https://edint.es/def/zona-regulatoria> <http://purl.org/dc/terms/modified> "2026-09-17"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://edint.es/def/zona-regulatoria> <http://purl.org/dc/terms/modified> "2026-12-03"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://edint.es/def/zona-regulatoria> <http://purl.org/dc/terms/publisher> _:genid5 .
 _:genid5 <https://schema.org/affiliation> "Federación Española de Municipios y Provincias" .
 _:genid5 <http://xmlns.com/foaf/0.1/name> "FEMP" .
@@ -41,8 +41,8 @@ _:genid6 <http://xmlns.com/foaf/0.1/homepage> <https://www.femp.es/> .
 <https://edint.es/def/zona-regulatoria> <http://www.w3.org/2000/01/rdf-schema#comment> "Currently, vocabularies exist for administrative divisions (esadm) and geometries (GeoSPARQL), but there was a semantic gap for representing functional entities that overlay the urban grid (LEZ, Loading/Unloading, etc.) without adhering to fixed administrative boundaries. This ontology fills that gap."@en .
 <https://edint.es/def/zona-regulatoria> <http://www.w3.org/2000/01/rdf-schema#label> "Regulated Zones"@en .
 <https://edint.es/def/zona-regulatoria> <http://www.w3.org/2000/01/rdf-schema#label> "Zonas Regulatorias"@es .
-<https://edint.es/def/zona-regulatoria> <http://www.w3.org/2002/07/owl#priorVersion> <https://github.com/EDINT-Ontologia/edint-ontologia-zona-regulatoria/releases/tag/v0.2> .
-<https://edint.es/def/zona-regulatoria> <http://www.w3.org/2002/07/owl#versionInfo> "0.2.1" .
+<https://edint.es/def/zona-regulatoria> <http://www.w3.org/2002/07/owl#priorVersion> <https://github.com/EDINT-Ontologia/edint-ontologia-zona-regulatoria/releases/tag/v0.2.1> .
+<https://edint.es/def/zona-regulatoria> <http://www.w3.org/2002/07/owl#versionInfo> "0.2.2" .
 <https://edint.es/def/zona-regulatoria> <https://schema.org/codeRepository> <https://github.com/EDINT-Ontologia/edint-ontologia-zona-regulatoria> .
 <https://edint.es/def/zona-regulatoria> <https://schema.org/creativeWorkStatus> "Ontology Specification"@en .
 <https://edint.es/def/zona-regulatoria> <https://schema.org/funding> "Espacio de Datos para las Infraestructuras Urbanas Inteligentes (EDINT)" .

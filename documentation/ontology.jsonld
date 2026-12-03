@@ -313,10 +313,10 @@
   } ],
   "http://purl.org/dc/terms/bibliographicCitation" : [ {
     "@language" : "en",
-    "@value" : "EDINT Regulated Zone Ontology. EDINT. Revision: v0.2.1."
+    "@value" : "EDINT Regulated Zone Ontology. EDINT. Revision: v0.2.2."
   }, {
     "@language" : "es",
-    "@value" : "Ontología EDINT de Zonas Regulatorias. EDINT. Revisión: v0.2.1."
+    "@value" : "Ontología EDINT de Zonas Regulatorias. EDINT. Revisión: v0.2.2."
   } ],
   "http://purl.org/dc/terms/created" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
@@ -340,14 +340,14 @@
   } ],
   "http://purl.org/dc/terms/issued" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
-    "@value" : "2026-09-17"
+    "@value" : "2026-12-03"
   } ],
   "http://purl.org/dc/terms/license" : [ {
     "@id" : "https://creativecommons.org/licenses/by-sa/4.0/"
   } ],
   "http://purl.org/dc/terms/modified" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
-    "@value" : "2026-09-17"
+    "@value" : "2026-12-03"
   } ],
   "http://purl.org/dc/terms/publisher" : [ {
     "@id" : "_:genid5"
@@ -389,13 +389,13 @@
     "@id" : "http://www.opengis.net/ont/geosparql"
   } ],
   "http://www.w3.org/2002/07/owl#priorVersion" : [ {
-    "@id" : "https://github.com/EDINT-Ontologia/edint-ontologia-zona-regulatoria/releases/tag/v0.2"
+    "@id" : "https://github.com/EDINT-Ontologia/edint-ontologia-zona-regulatoria/releases/tag/v0.2.1"
   } ],
   "http://www.w3.org/2002/07/owl#versionIRI" : [ {
-    "@id" : "https://edint.es/def/zona-regulatoria/0.2.1"
+    "@id" : "https://edint.es/def/zona-regulatoria/0.2.2"
   } ],
   "http://www.w3.org/2002/07/owl#versionInfo" : [ {
-    "@value" : "0.2.1"
+    "@value" : "0.2.2"
   } ],
   "https://schema.org/codeRepository" : [ {
     "@id" : "https://github.com/EDINT-Ontologia/edint-ontologia-zona-regulatoria"
